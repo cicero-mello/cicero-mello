@@ -1,47 +1,42 @@
-## Original Public Projects:
+### Main Projects
+| Name          | Development Area | Frameworks     | Status                                                                                                                                                                   |
+|---------------|------------------|----------------|-----------------------------------------------------------------------|
+| #####         | Mobile           | React Native   | ![status](https://img.shields.io/badge/Preparing_Big_Release-black)   |
+| #####         | Desktop          | Tauri          | ![status](https://img.shields.io/badge/WIP-BE6729)                    |
 
-### Front-End Web:
-| Name          | Framework | Status                                                                                                 |
-|---------------|-----------|--------------------------------------------------------------------------------------------------------|
-| Portfolio     | Qwik      | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/portfolio)   |
-| C-Streaming   | Gatsby    | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/c-streaming) |
-| PokéInfo      | Preact    | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/poke-info)   |
-
-
-### Full-Stack Web:
-| Name       | Frameworks        | Status                                                                                                      |
-|------------|-------------------|-------------------------------------------------------------------------------------------------------------|
-| Ice-CRUD   | Next.js & Fastify | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/ice-crud-frontend) |
-
-
-### Desktop App:
-| Name | Framework              | Status                                                                                        |
-|------|------------------------|-----------------------------------------------------------------------------------------------|
-| zlk  | Tauri (SolidJS & Rust) | [![status](https://img.shields.io/badge/PAUSED-BE292C)](https://github.com/cicero-mello/zlk)  |
-
-
-### NPM Packages:
-| Name              | Category       | Current Version                                                                                                          |
-|-------------------|----------------|--------------------------------------------------------------------------------------------------------------------------|
-| cm-ricochet       | Web Animations | [![npm](https://img.shields.io/npm/v/cm-ricochet?color=7D29BE)](https://github.com/cicero-mello/cm-ricochet)             |
-| cm-glitch         | Web Animations | [![npm](https://img.shields.io/npm/v/cm-glitch?color=7D29BE)](https://github.com/cicero-mello/cm-glitch)                 |
-| cm-typing-effect  | Web Animations | [![npm](https://img.shields.io/npm/v/cm-typing-effect?color=7D29BE)](https://github.com/cicero-mello/cm-typing-effect)   |
-| diceware-ptbr     | Security       | [![npm](https://img.shields.io/npm/v/diceware-ptbr?color=7D29BE)](https://github.com/cicero-mello/diceware-ptbr)         |
-| diceware-en       | Security       | [![npm](https://img.shields.io/npm/v/diceware-en?color=7D29BE)](https://github.com/cicero-mello/diceware-en)             |
-
+<!-- [![PlayStore](https://img.shields.io/badge/Published-Google_Play_Store-4285F6?labelColor=5D42F6)](https://play.google.com/store/apps/details?id=com.ciceromello.nozlock) -->
 &nbsp;
 
-## Courses and Events:
+
+### NPM Packages &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[![npm](https://img.shields.io/npm-stat/dm/cicero-mello?labelColor=BA5253&color=DF595B)](https://www.npmjs.com/settings/cicero-mello/packages)
+| Name              | Category       | Current Version                                                                                                                            |
+|-------------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| diceware-ptbr     | Security       | [![npm](https://img.shields.io/npm/v/diceware-ptbr?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/diceware-ptbr)         |
+| diceware-en       | Security       | [![npm](https://img.shields.io/npm/v/diceware-en?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/diceware-en)             |
+| last-update-text  | UX/UI          | [![npm](https://img.shields.io/npm/v/last-update-text?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/last-update-text)   |
+| cm-ricochet       | Web Animations | [![npm](https://img.shields.io/npm/v/cm-ricochet?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/cm-ricochet)             |
+| cm-glitch         | Web Animations | [![npm](https://img.shields.io/npm/v/cm-glitch?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/cm-glitch)                 |
+| cm-typing-effect  | Web Animations | [![npm](https://img.shields.io/npm/v/cm-typing-effect?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/cm-typing-effect)   |
+
+&emsp;
+
+
+
+### Learning by Building
+| Name              | Category          | Framework         | Status                                                                                                        |
+|-------------------|-------------------|-------------------|---------------------------------------------------------------------------------------------------------------|
+| Portfolio (2025)  | Front-End Web     | Qwik              | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/portfolio)          |
+| C-Streaming       | Front-End Web     | Gatsby            | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/c-streaming)        |
+| PokéInfo          | Front-End Web     | Preact            | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/poke-info)          |
+| Ice-CRUD          | Full-Stack Web    | Next.js & Fastify | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/ice-crud-frontend)  |
+
+- All projects here were my own ideas and designs.
+
+&emsp;
+
+### Some Courses and Events
 | Name     | Development Area | Frameworks      | Status                                                                                                         |
 |----------|------------------|-----------------|----------------------------------------------------------------------------------------------------------------|
 | Nearby   | Mobile           | React Native    | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/nearby-react-native) |
 | in.orbit | Full-Stack       | React & Fastify | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/in.orbit-react)      |
 | My Links | Mobile           | React Native    | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/my-links)            |
-
-&nbsp;
-
-## Original Private Projects:
-| Name          | Development Area | Frameworks      | Status                                                                                                                                                           |
-|---------------|------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Nozlock       | Mobile           | React Native    | [![PlayStore](https://img.shields.io/badge/Published-Google_Play_Store-4285F6?labelColor=5D42F6)](https://play.google.com/store/apps/details?id=com.ciceromello.nozlock) |
-| (unrevealed)  | Mobile           | React Native    | Waiting (due to bureaucracy)                                                                                                                                     |
