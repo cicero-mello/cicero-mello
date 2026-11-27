@@ -1,8 +1,8 @@
 ### Main Projects
-| Name          | Development Area | Frameworks     | Status                                                                                                                                                                   |
-|---------------|------------------|----------------|-----------------------------------------------------------------------|
-| #####         | Mobile           | React Native   | ![status](https://img.shields.io/badge/Preparing_Big_Release-black)   |
-| #####         | Desktop          | Tauri          | ![status](https://img.shields.io/badge/WIP-BE6729)                    |
+| Name          | Development Area | Frameworks     | Status                |
+|---------------|------------------|----------------|-----------------------|
+| #####         | Mobile           | React Native   | Preparing Big Release |
+| #####         | Desktop          | Tauri          | WIP                   |
 
 <!-- [![PlayStore](https://img.shields.io/badge/Published-Google_Play_Store-4285F6?labelColor=5D42F6)](https://play.google.com/store/apps/details?id=com.ciceromello.nozlock) -->
 &nbsp;
