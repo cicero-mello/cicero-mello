@@ -30,8 +30,6 @@
 | PokéInfo          | Front-End Web     | Preact            | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/poke-info)          |
 | Ice-CRUD          | Full-Stack Web    | Next.js & Fastify | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/ice-crud-frontend)  |
 
-- All projects here were my own ideas and designs.
-
 &emsp;
 
 ### Some Courses and Events
