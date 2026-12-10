@@ -15,6 +15,7 @@
 | diceware-en       | Security       | [![npm](https://img.shields.io/npm/v/diceware-en?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/diceware-en)             |
 | random-int-up-to  | Security       | [![npm](https://img.shields.io/npm/v/random-int-up-to?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/random-int-up-to)   |
 | one-in            | Games          | [![npm](https://img.shields.io/npm/v/one-in?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/one-in)                       |
+| shuffle-bag       | Games          | [![npm](https://img.shields.io/npm/v/shuffle-bag?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/shuffle-bag)             |
 | last-update-text  | UX/UI          | [![npm](https://img.shields.io/npm/v/last-update-text?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/last-update-text)   |
 | cm-ricochet       | Web Animations | [![npm](https://img.shields.io/npm/v/cm-ricochet?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/cm-ricochet)             |
 | cm-glitch         | Web Animations | [![npm](https://img.shields.io/npm/v/cm-glitch?labelColor=552878&color=7D29BE)](https://github.com/cicero-mello/cm-glitch)                 |
