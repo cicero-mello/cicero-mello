@@ -28,6 +28,7 @@
 ### Learning by Building
 | Name              | Category          | Framework         | Status                                                                                                        |
 |-------------------|-------------------|-------------------|---------------------------------------------------------------------------------------------------------------|
+| Pong              | Desktop Game      | MonoGame          | [![status](https://img.shields.io/badge/WIP-BE7829)](https://github.com/cicero-mello/pong)                    |
 | Portfolio (2025)  | Front-End Web     | Qwik              | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/portfolio)          |
 | C-Streaming       | Front-End Web     | Gatsby            | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/c-streaming)        |
 | PokéInfo          | Front-End Web     | Preact            | [![status](https://img.shields.io/badge/Finished-47BE29)](https://github.com/cicero-mello/poke-info)          |
